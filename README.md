@@ -195,6 +195,9 @@ This project delivers a dedicated digital platform that improves:
 
 Completed and successfully deployed as a functional MVP for CASE research operations.
 
+## Attachments
+All frontend and backend code were included, along with instructions for local setup and a demonstration of the exported CSV data results.
+
 ---
 
 ## Acknowledgements
